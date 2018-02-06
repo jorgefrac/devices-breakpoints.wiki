@@ -1,3 +1,13 @@
+## Viewport
+El **Viewport** de nuestra pantalla se basa en las medidas standars con las cuales son de **0px** a **1920px** como el ancho de un dispositivo y de **0px** a **1080px** como el alto de un dispositivo.
+
+💻 **Viewport**
+
+(1920px for 1080px)
+
+![image](https://storage.googleapis.com/material-design/publish/material_v_12/assets/0B8olV15J7abPSGFxemFiQVRtb1k/layout-adaptive-breakpoints-01.png)
+_Image by Google adaptive breakpoints_
+
 ## Variables
 Nuestras variables para la manipulación de los **breakpoints**, se declaran en nuestro file de `_variables.scss` con los siguientes nombres:
 
