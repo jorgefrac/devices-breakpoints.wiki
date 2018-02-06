@@ -8,6 +8,12 @@ El **Viewport** de nuestra pantalla se basa en las medidas standars con las cual
 ![image](https://storage.googleapis.com/material-design/publish/material_v_12/assets/0B8olV15J7abPSGFxemFiQVRtb1k/layout-adaptive-breakpoints-01.png)
 _Image by Google adaptive breakpoints_
 
+### ¿Como obtener el tamaño de nuestro viewport?
+
+Podemos obtener el dispositivo de **Viewport** o resolución de nuestra pantalla en base al dispositivo que estamos utilizando con la siguiente aplicación.
+
+🕹 Get size the device — [mydevice.io](https://mydevice.io)
+
 ## Variables
 Nuestras variables para la manipulación de los **breakpoints**, se declaran en nuestro file de `_variables.scss` con los siguientes nombres:
 
@@ -18,6 +24,8 @@ Small = 768px
 Medium = 1024px
 
 Large = 1440px
+
+Full =  1600px
 
 ```scss
 /* = Size Breakpoints
