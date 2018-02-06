@@ -36,4 +36,60 @@ $screen-md:			1024px !default;		// -> Medium (Laptop and tablets)
 $screen-lg:			1440px !default;		// -> Large (Desktops PC)
 $screen-full:			1600px !default;		// -> Full (Device full HD)
 ```
- 
+
+## Media querie
+
+## Sintaxis Breakpoints
+Declarando nuestra función para la utilización de medias queries.
+
+```scss
+
+@mixin media($breakpoint...){
+
+}
+
+```
+Media querie para dispositivos de tipo 📱**small**
+```scss
+
+@if index($breakpoint, xs){
+	@media (min-width: 0px) and (max-width: $screen-xs) {
+		@content;
+	}
+}
+
+```
+
+Media querie para dispositivos de tipo 📲**medium**
+```scss
+
+@if index($breakpoint, medium){
+	@media (min-width: $screen-sm+1) and (max-width: $screen-md) {
+		@content;
+	}
+}
+
+```
+
+Media querie para dispositivos de tipo 💻**large**
+```scss
+
+@if index($breakpoint, large){
+	@media (min-width: $screen-md+1) and (max-width: $screen-lg) {
+		@content;
+	}
+}
+
+```
+
+Media querie para dispositivos de tipo 🖥**full**
+```scss
+
+@if index($breakpoint, full){
+	@media (min-width: $screen-lg+1) {
+		@content;
+	}
+}
+
+```
+
