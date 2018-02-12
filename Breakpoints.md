@@ -1,5 +1,5 @@
 ## Viewport
-El **Viewport** de nuestra pantalla se basa en las medidas standars con las cuales son de **0px** a **1920px** como el ancho de un dispositivo y de **0px** a **1080px** como el alto de un dispositivo.
+El **Viewport** de nuestra pantalla se basa en las medidas standars con las cuales son de (**0px** a **1920px**) como el _ancho_ de un dispositivo y de (**0px** a **1080px**) como el _alto_ de un dispositivo.
 
 💻 **Viewport**
 
@@ -10,7 +10,7 @@ _Image by Google adaptive breakpoints_
 
 ### ¿Como obtener el tamaño de nuestro viewport?
 
-Podemos obtener el dispositivo de **Viewport** o resolución de nuestra pantalla en base al dispositivo que estamos utilizando con la siguiente aplicación.
+Podemos obtener el **Viewport** o resolución de nuestra pantalla en base al dispositivo que estamos utilizando con la siguiente aplicación.
 
 🕹 Get size the device — [mydevice.io](https://mydevice.io)
 
