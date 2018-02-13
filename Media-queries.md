@@ -21,6 +21,7 @@ Tipos:
 Declaración básica:
 ```css
 // my media querie sintaxis
+
 @media (max-width: 600px) {
   .mysidebar {
     display: none;
@@ -30,6 +31,8 @@ Declaración básica:
 
 Declaración con operador lógico **_and_**
 ```css
+//ancho mínimo 780 pixeles y ancho máximo 1024 pixeles
+
 @media (min-width: 780px) and (max-width: 1024px){
   ...
 }
