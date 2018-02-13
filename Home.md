@@ -1,2 +1,2 @@
 ## Introducción:
-Para generar nuestro Design Web **Responsive** necesitamos de crear ciertos **Media Queries** los cuales nos ayudaran en esa parte.
+Para generar nuestro Design Web **Responsive** necesitamos crear ciertos **Media Queries** los cuales nos ayudaran en esa parte.
