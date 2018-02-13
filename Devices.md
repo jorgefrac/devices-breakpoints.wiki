@@ -8,11 +8,11 @@ Para saber más sobre los diferentes **_sizes_** que existen para dispositivos e
 
 #### Devices sizes
 
-📏 [screensiz](http://screensiz.es/)
+📏 [**screensiz**](http://screensiz.es/)
 
-📏 [viewport sizes](http://viewportsizes.com/)
+📏 [**viewport sizes**](http://viewportsizes.com/)
 
-📏 [Device metrics](https://material.io/devices/)
+📏 [**Device metrics**](https://material.io/devices/)
 
 ### Emulator devices
 Es muy importante realizar pruebas de nuestro website que estamos desarrollando en diferentes dispositivos. La primera opción y la más rápida podría ser mediante la herramienta de **Google** de emulación que podemos activar mediante el siguiente shortcut `ctrl-shift-j`
@@ -21,7 +21,7 @@ Es muy importante realizar pruebas de nuestro website que estamos desarrollando 
 
 La otra opción seria utilizar alguna plataforma la cual contienen ciertos servicios para realizar dichas pruebas con herramientas mas completas. Existe una llamada **browserstack**
 
-💻 [browserstack](https://www.browserstack.com/)
+💻 [**browserstack**](https://www.browserstack.com/)
 
 También
  
