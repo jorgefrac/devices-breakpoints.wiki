@@ -1,7 +1,7 @@
-## 📐 ¿Que es una Media querie?
-**Media querie** nos ayuda a adaptar nuestras _hojas de estilo_(css) a diferentes dispositivos por medio de condiciones, que definimos mediante expresiones de rangos.
+## 📐 ¿Que es una Media Querie?
+**Media querie** nos ayuda a adaptar nuestras _hojas de estilo_(**css**) a los diferentes dispositivos por medio de condiciones, que definimos mediante expresiones de rangos.
 
-Su función es muy fácil de entender tienes que declarar tu **Media querie** con alguna condición en base a un dispositivo(s) y si coinciden con el dispositivo del _usuario_, puedes manipular tu _hoja de estilo_(css) para dicha necesidad, por ejemplo:
+Su función es muy fácil de entender ya que tienes que declarar tu **Media querie** con alguna condición en base a un dispositivo(s) y si coinciden con el dispositivo del _usuario_, puedes manipular tu _hoja de estilo_(**css**) para dicha necesidad, por ejemplo:
 
 - Cambiar el color.
 - Cambiar el tamaño de la fuente.
