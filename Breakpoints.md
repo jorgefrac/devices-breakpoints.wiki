@@ -37,7 +37,16 @@ $screen-lg:			1440px !default;		// -> Large (Desktops PC)
 $screen-full:			1600px !default;		// -> Full (Device full HD)
 ```
 
-## Media querie
+## ¿Que es una Media querie?
+Media querie
+
+**@media:** La etiqueta media nos ayuda a inicializar y declarar nuestra media querie para realizar alguna condición. Existen diferentes tipos de media las cuales podemos aplicar dependiendo del tipo de condición que necesitemos.
+
+Tipos:
+* all
+* print
+* screen
+* speech
 
 ## Sintaxis Breakpoints
 Declarando nuestra función para la utilización de medias queries.
