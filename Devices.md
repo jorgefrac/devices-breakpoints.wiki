@@ -6,7 +6,7 @@ Existen muchos tipos de dispositivos para acceder o visualizar un **_website_** 
 
 Para saber más sobre los diferentes **_sizes_** que existen para dispositivos en específico, se han creado algunas _lista_ para ello:
 
-**Devices sizes**
+#### Devices sizes
 
 📏 [screensiz](http://screensiz.es/)
 
@@ -14,5 +14,15 @@ Para saber más sobre los diferentes **_sizes_** que existen para dispositivos e
 
 📏 [Device metrics](https://material.io/devices/)
 
+### Emulator devices
+Es muy importante realizar pruebas de nuestro website que estamos desarrollando en diferentes dispositivos. La primera opción y la más rápida podría ser mediante la herramienta de **Google** de emulación que podemos activar mediante el siguiente shortcut `ctrl-shift-j`
 
+💻 The shortcut you should use to open **Google** DevTools is actually **ctrl-shift-j.**
+
+La otra opción seria utilizar alguna plataforma la cual contienen ciertos servicios para realizar dichas pruebas con herramientas mas completas. Existe una llamada **browserstack**
+
+💻 [browserstack](https://www.browserstack.com/)
+
+También
+ 
 chrome://inspect/
