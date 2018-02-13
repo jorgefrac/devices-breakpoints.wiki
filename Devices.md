@@ -1,1 +1,3 @@
 Devices
+
+chrome://inspect/
