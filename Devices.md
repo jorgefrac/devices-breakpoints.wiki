@@ -6,7 +6,7 @@ Existen muchos tipos de dispositivos para acceder o visualizar un **_website_** 
 
 Para saber más sobre los diferentes **_sizes_** que existen para dispositivos en específico, se han creado algunas _lista_ para ello:
 
-#### Devices sizes
+### Devices sizes
 
 📏 [**screensiz**](http://screensiz.es/)
 
