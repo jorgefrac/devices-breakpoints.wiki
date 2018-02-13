@@ -23,6 +23,8 @@ La otra opción seria utilizar alguna plataforma la cual contienen ciertos servi
 
 💻 [**browserstack**](https://www.browserstack.com/)
 
-También
+También existe la opción de utilizar nuestro propio dispositivo mobile para ello necesitamos
+* Un cable **USB**
+* Dispositivo Mobile (**SO Android**)
  
 chrome://inspect/
