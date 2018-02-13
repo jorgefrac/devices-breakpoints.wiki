@@ -16,12 +16,21 @@ Tipos:
 * screen
 * speech
 
-**Sintaxis:**
+### ✏️ Sintaxis:
+
+Declaración básica:
 ```css
 // my media querie sintaxis
 @media (max-width: 600px) {
   .mysidebar {
     display: none;
   }
+}
+```
+
+Declaración con operador lógico **_and_**
+```css
+@media (min-width: 780px) and (max-width: 1024px){
+  ...
 }
 ```
