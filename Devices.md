@@ -31,9 +31,12 @@ También existe la opción de utilizar nuestro propio dispositivo mobile para el
 * Un cable **USB**
 * Dispositivo Mobile (**SO Android**)
  
-* 1.- Settings / Configuración.
-* 2.- About device / Acerca del teléfono.
-* 3.- Build number / Número de compilación
+* **1.-** Settings / Configuración.
+* **2.-** About device / Acerca del teléfono.
+* **3.-** Build number / Número de compilación
+* **4.-** Developer options / Programador {}
+* **5.-** USB debugging
+
 
 ```
 chrome://inspect/
