@@ -37,7 +37,9 @@ También existe la opción de utilizar nuestro propio dispositivo mobile para el
 * **4.-** Developer options / Programador {}.
 * **5.-** USB debugging.
 
+Acceder desde tu navegador **Google Chrome** a la siguiente _ruta_:
 
 ```
 chrome://inspect/
 ```
+
